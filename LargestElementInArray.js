@@ -5,4 +5,5 @@
             if(x[i]>max)
             max=x[i];
         }
+document.getElementById("demo").innerHTML="The largest element in the array is "+max;
         console.log(max)
